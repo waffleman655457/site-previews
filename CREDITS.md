@@ -148,33 +148,33 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 ## Batch 2 (style B)
 
 ### community-barbershop-longwood
-- A Barber Holding a Hair Clipper Trimming a Boy's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/7697401/
-- A Man Sitting in a Barbershop | Photographer name pending on Pexels | https://www.pexels.com/photo/7697273/
+- A Barber Holding a Hair Clipper Trimming a Boy's Hair | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697401/
+- A Man Sitting in a Barbershop | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697273/
 - Brown Leather Barbers Chairs in a Barber Shop | Photo by Marvin Sacdalan on Pexels | https://www.pexels.com/photo/13138476/
 - Barber Shaving Customer with a Razor | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697441/
 
 ### universal-barber-shop-casselberry
-- Man Getting His Hair Cut at a Barber Shop | Photographer name pending on Pexels | https://www.pexels.com/photo/7447136/
-- Cutting Hair with Electric Shaver in Close-up View | Photographer name pending on Pexels | https://www.pexels.com/photo/18213697/
-- Classic Barbershop with Traditional Barber Pole | Photographer name pending on Pexels | https://www.pexels.com/photo/37608858/
+- Man Getting His Hair Cut at a Barber Shop | Photo by Gustavo Fring on Pexels | https://www.pexels.com/photo/7447136/
+- Cutting Hair with Electric Shaver in Close-up View | Photo by Cláudio Emanuel on Pexels | https://www.pexels.com/photo/18213697/
+- Classic Barbershop with Traditional Barber Pole | Photo by Giant Asparagus on Pexels | https://www.pexels.com/photo/37608858/
 - Barber Shaving a Man's Beard with Hair Clipper | Photo by Los Muertos Crew on Pexels | https://www.pexels.com/photo/8867401/
 
 ### 444-barber-studios-oviedo
-- A Barber Trimming a Bearded Man's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/7697644/
-- Professional Barber Trimming Hair at Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/29189825/
+- A Barber Trimming a Bearded Man's Hair | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697644/
+- Professional Barber Trimming Hair at Salon | Photo by David Mosquera on Pexels | https://www.pexels.com/photo/29189825/
 - Interior Design of Barbers | Photo by Max Chen on Pexels | https://www.pexels.com/photo/18090356/
 - Black Leather Barber Chair in Front of Mirror | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3993293/
 
 ### golden-touch-barber-lounge-apopka
 - Bearded Barber Cutting Boy Hair in Hair Salon | Photo by Kawê Rodrigues on Pexels | https://www.pexels.com/photo/19664862/
-- Person Holding a Gold Razor | Photographer name pending on Pexels | https://www.pexels.com/photo/7697316/
+- Person Holding a Gold Razor | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697316/
 - Interior of a Barber Shop with Vintage Leather Chairs and Checkered Floor | Photo by Raphael Ragucci on Pexels | https://www.pexels.com/photo/17665771/
 - Barber Grooming Customers Beard | Photo by Zeynep Sude Emek on Pexels | https://www.pexels.com/photo/14832517/
 
 ### ace-of-fades-longwood
 - Salon Chair Beside Oil Heater in Front of Mirror Inside Room | Photo by Lisa Fotios on Pexels | https://www.pexels.com/photo/1895701/
 - A Barber Using a Razor Blade | Photo by izzet çakallı on Pexels | https://www.pexels.com/photo/12464841/
-- A Barber Shampooing a Client | Photographer name pending on Pexels | https://www.pexels.com/photo/7518730/
+- A Barber Shampooing a Client | Photo by Pavel Danilyuk on Pexels | https://www.pexels.com/photo/7518730/
 - A Man Getting a Moustache Grooming | Photo by Лена Gromakova on Pexels | https://www.pexels.com/photo/9153970/
 
 ### geraldobarber-oviedo
@@ -184,8 +184,8 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Man Shaving Man's Beard Using Straight Razor | Photo by Th2city Santana on Pexels | https://www.pexels.com/photo/2076931/
 
 ### riptide-barber-parlour-orlando
-- Vintage Barbershop Facade with Iconic Pole | Photographer name pending on Pexels | https://www.pexels.com/photo/31162557/
-- Vintage Barber Shop Interior with Classic Chairs | Photographer name pending on Pexels | https://www.pexels.com/photo/37764947/
+- Vintage Barbershop Facade with Iconic Pole | Photo by Luis Mario Montalvo Gallegos on Pexels | https://www.pexels.com/photo/31162557/
+- Vintage Barber Shop Interior with Classic Chairs | Photo by wal_ 172619 on Pexels | https://www.pexels.com/photo/37764947/
 - Barber Shaving Customer with a Razor | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697441/
 - Man in White and Blue Striped Dress Shirt Wearing Silver Link Watch | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3998431/
 
@@ -196,64 +196,64 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - The Interior of a Barber Shop | Photo by Pavel Danilyuk on Pexels | https://www.pexels.com/photo/7518728/
 
 ### the-barber-cave-longwood
-- Man Wearing a Black Face Mask Trimming a Man's Beard | Photographer name pending on Pexels | https://www.pexels.com/photo/5853393/
+- Man Wearing a Black Face Mask Trimming a Man's Beard | Photo by alexandre saraiva carniato on Pexels | https://www.pexels.com/photo/5853393/
 - Brown Leather Barbers Chairs in a Barber Shop | Photo by Marvin Sacdalan on Pexels | https://www.pexels.com/photo/13138476/
-- Cutting Hair with Electric Shaver in Close-up View | Photographer name pending on Pexels | https://www.pexels.com/photo/18213697/
+- Cutting Hair with Electric Shaver in Close-up View | Photo by Cláudio Emanuel on Pexels | https://www.pexels.com/photo/18213697/
 - Black Leather Barber Chair in Front of Mirror | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3993293/
 
 ### cutn-times-barber-shop-sanford
 - A Barber Using a Razor Blade | Photo by izzet çakallı on Pexels | https://www.pexels.com/photo/12464841/
-- Classic Barbershop with Traditional Barber Pole | Photographer name pending on Pexels | https://www.pexels.com/photo/37608858/
+- Classic Barbershop with Traditional Barber Pole | Photo by Giant Asparagus on Pexels | https://www.pexels.com/photo/37608858/
 - A Person Sitting in a Barbershop | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697656/
 - Man Shaving Man's Beard Using Straight Razor | Photo by Th2city Santana on Pexels | https://www.pexels.com/photo/2076931/
 
 ### dopeboicutz-winter-park
-- A Barber Trimming a Bearded Man's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/7697644/
-- Cutting Hair with Electric Shaver in Close-up View | Photographer name pending on Pexels | https://www.pexels.com/photo/18213697/
-- Professional Barber Trimming Hair at Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/29189825/
+- A Barber Trimming a Bearded Man's Hair | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697644/
+- Cutting Hair with Electric Shaver in Close-up View | Photo by Cláudio Emanuel on Pexels | https://www.pexels.com/photo/18213697/
+- Professional Barber Trimming Hair at Salon | Photo by David Mosquera on Pexels | https://www.pexels.com/photo/29189825/
 - Barber Grooming Customers Beard | Photo by Zeynep Sude Emek on Pexels | https://www.pexels.com/photo/14832517/
 
 ### hq-barber-shop-lake-mary
 - Interior Design of Barbers | Photo by Max Chen on Pexels | https://www.pexels.com/photo/18090356/
 - Bearded Barber Cutting Boy Hair in Hair Salon | Photo by Kawê Rodrigues on Pexels | https://www.pexels.com/photo/19664862/
-- Person Holding a Gold Razor | Photographer name pending on Pexels | https://www.pexels.com/photo/7697316/
-- A Man Sitting in a Barbershop | Photographer name pending on Pexels | https://www.pexels.com/photo/7697273/
+- Person Holding a Gold Razor | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697316/
+- A Man Sitting in a Barbershop | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7697273/
 
 ### noire-nail-bar-oviedo
 - Empty Nail Salon Interior with Modern Decor | Photo by Alec Adriano on Pexels | https://www.pexels.com/photo/36328527/
-- Nail Art | Photographer name pending on Pexels | https://www.pexels.com/photo/22668324/
-- A Person's Hand Inside the UV Lamp | Photographer name pending on Pexels | https://www.pexels.com/photo/9099607/
+- Nail Art | Photo by Kerim Eveyik on Pexels | https://www.pexels.com/photo/22668324/
+- A Person's Hand Inside the UV Lamp | Photo by Diana on Pexels | https://www.pexels.com/photo/9099607/
 - Colorful Nail Polish Selection in a Salon Setting | Photo by José Antonio Otegui Auzmendi on Pexels | https://www.pexels.com/photo/34930139/
 
 ### top-nails-spa-lake-mary
-- People Having Feet Massage | Photographer name pending on Pexels | https://www.pexels.com/photo/19695979/
+- People Having Feet Massage | Photo by Jonathan Borba on Pexels | https://www.pexels.com/photo/19695979/
 - Professional Nail Manicure in Beauty Salon | Photo by José Antonio Otegui Auzmendi on Pexels | https://www.pexels.com/photo/34930141/
-- Woman With Red Nail Polish on Toes Receiving Foot Massage | Photographer name pending on Pexels | https://www.pexels.com/photo/6663599/
+- Woman With Red Nail Polish on Toes Receiving Foot Massage | Photo by Arina Krasnikova on Pexels | https://www.pexels.com/photo/6663599/
 - Pink Nail Polishes on the Table | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/10605240/
 
 ### nailed-it-salon-winter-park
-- Pink Flower and Woman Manicure | Photographer name pending on Pexels | https://www.pexels.com/photo/20715643/
+- Pink Flower and Woman Manicure | Photo by mehrab zahedbeigi on Pexels | https://www.pexels.com/photo/20715643/
 - A Person Doing a Manicure | Photo by Viktorya Sergeeva on Pexels | https://www.pexels.com/photo/14267564/
-- Woman in a Lace Top Wearing Gloves Holding a Person's Finger | Photographer name pending on Pexels | https://www.pexels.com/photo/4677859/
+- Woman in a Lace Top Wearing Gloves Holding a Person's Finger | Photo by Leeloo The First on Pexels | https://www.pexels.com/photo/4677859/
 - Interior of a Beauty Salon | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755155/
 
 ### sophisticated-tips-sanford
-- Elegant Pink Manicure with Floral Background | Photographer name pending on Pexels | https://www.pexels.com/photo/38901355/
+- Elegant Pink Manicure with Floral Background | Photo by Casa Rio Beauty Salon on Pexels | https://www.pexels.com/photo/38901355/
 - A Person Applying Nail Polish | Photo by Son Tung Tran on Pexels | https://www.pexels.com/photo/6446793/
-- A Person's Hand Inside the UV Lamp | Photographer name pending on Pexels | https://www.pexels.com/photo/9099607/
+- A Person's Hand Inside the UV Lamp | Photo by Diana on Pexels | https://www.pexels.com/photo/9099607/
 - Colorful Nail Polish Selection in a Salon Setting | Photo by José Antonio Otegui Auzmendi on Pexels | https://www.pexels.com/photo/34930139/
 
 ### endless-esme-sanford
 - Interior of a Beauty Salon | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755155/
-- Nail Art | Photographer name pending on Pexels | https://www.pexels.com/photo/22668324/
-- Elegant Pink Manicure with Floral Background | Photographer name pending on Pexels | https://www.pexels.com/photo/38901355/
-- Woman With Red Nail Polish on Toes Receiving Foot Massage | Photographer name pending on Pexels | https://www.pexels.com/photo/6663599/
+- Nail Art | Photo by Kerim Eveyik on Pexels | https://www.pexels.com/photo/22668324/
+- Elegant Pink Manicure with Floral Background | Photo by Casa Rio Beauty Salon on Pexels | https://www.pexels.com/photo/38901355/
+- Woman With Red Nail Polish on Toes Receiving Foot Massage | Photo by Arina Krasnikova on Pexels | https://www.pexels.com/photo/6663599/
 
 ### lash-me-lounge-lake-mary
-- Woman Doing Lashes at Beautician | Photographer name pending on Pexels | https://www.pexels.com/photo/16554435/
-- Professional Eyelash Extension Application Close-Up | Photographer name pending on Pexels | https://www.pexels.com/photo/33723106/
-- Person Working on Eyelash of a Woman | Photographer name pending on Pexels | https://www.pexels.com/photo/5128220/
-- Close-Up of Eyelash Extension Procedure | Photographer name pending on Pexels | https://www.pexels.com/photo/36930354/
+- Woman Doing Lashes at Beautician | Photo by Joice Rivas on Pexels | https://www.pexels.com/photo/16554435/
+- Professional Eyelash Extension Application Close-Up | Photo by Layla Luany on Pexels | https://www.pexels.com/photo/33723106/
+- Person Working on Eyelash of a Woman | Photo by Nataliya Vaitkevich on Pexels | https://www.pexels.com/photo/5128220/
+- Close-Up of Eyelash Extension Procedure | Photo by Kerim Eveyik on Pexels | https://www.pexels.com/photo/36930354/
 
 ### pawzazz-pet-grooming-casselberry
 - Groomer Trimming Dog | Photo by Goochie Poochie Grooming on Pexels | https://www.pexels.com/photo/19145886/
@@ -286,46 +286,46 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - A Person Drying Her Dog | Photo by Yaroslav Shuraev on Pexels | https://www.pexels.com/photo/8498540/
 
 ### divine-grace-salon-longwood
-- A Hairdresser Working on a Client | Photographer name pending on Pexels | https://www.pexels.com/photo/4783329/
-- Hairdresser Styling a Client's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/4783330/
-- Ceramic Sink in Hair Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/3736523/
+- A Hairdresser Working on a Client | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/4783329/
+- Hairdresser Styling a Client's Hair | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/4783330/
+- Ceramic Sink in Hair Salon | Photo by Polina Tankilevitch on Pexels | https://www.pexels.com/photo/3736523/
 - A Beautiful Woman with Dyed Hair | Photo by Arina Krasnikova on Pexels | https://www.pexels.com/photo/7752412/
 
 ### the-e-salon-suites-longwood
 - Cozy Beauty Salon | Photo by Max Vakhtbovych on Pexels | https://www.pexels.com/photo/7750125/
 - Black Leather Padded Stainless Steel Chairs | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3993309/
-- Hairdresser Styling a Client's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/4783330/
-- Woman Drying Long Hair with Hairdryer Indoors | Photographer name pending on Pexels | https://www.pexels.com/photo/36766928/
+- Hairdresser Styling a Client's Hair | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/4783330/
+- Woman Drying Long Hair with Hairdryer Indoors | Photo by Vitaly Gariev on Pexels | https://www.pexels.com/photo/36766928/
 
 ### ruths-beauty-salon-sanford
 - Beauty Salon | Photo by Ionela Mat on Pexels | https://www.pexels.com/photo/20263237/
 - Hair Salon Experience in Izmir | Photo by Doğan Alpaslan Demir on Pexels | https://www.pexels.com/photo/29546550/
-- A Woman Sitting Near the Sink | Photographer name pending on Pexels | https://www.pexels.com/photo/7755474/
-- Woman Getting Her Hair Shampoo | Photographer name pending on Pexels | https://www.pexels.com/photo/3993454/
+- A Woman Sitting Near the Sink | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755474/
+- Woman Getting Her Hair Shampoo | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3993454/
 
 ### arbor-park-salon-maitland
 - Leather Chairs in front of Round Mirrors | Photo by Max Vakhtbovych on Pexels | https://www.pexels.com/photo/7750124/
-- Woman Drying Long Hair with Hairdryer Indoors | Photographer name pending on Pexels | https://www.pexels.com/photo/36766928/
-- Ceramic Sink in Hair Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/3736523/
+- Woman Drying Long Hair with Hairdryer Indoors | Photo by Vitaly Gariev on Pexels | https://www.pexels.com/photo/36766928/
+- Ceramic Sink in Hair Salon | Photo by Polina Tankilevitch on Pexels | https://www.pexels.com/photo/3736523/
 - A Beautiful Woman with Dyed Hair | Photo by Arina Krasnikova on Pexels | https://www.pexels.com/photo/7752412/
 
 ### k-rocks-hair-studio-altamonte
-- A Woman Sitting Near the Sink | Photographer name pending on Pexels | https://www.pexels.com/photo/7755474/
-- A Hairdresser Working on a Client | Photographer name pending on Pexels | https://www.pexels.com/photo/4783329/
-- Woman Getting Her Hair Shampoo | Photographer name pending on Pexels | https://www.pexels.com/photo/3993454/
+- A Woman Sitting Near the Sink | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755474/
+- A Hairdresser Working on a Client | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/4783329/
+- Woman Getting Her Hair Shampoo | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/3993454/
 - Beauty Salon | Photo by Ionela Mat on Pexels | https://www.pexels.com/photo/20263237/
 
 ### ascension-salon-blond-oviedo
 - Hair Salon Experience in Izmir | Photo by Doğan Alpaslan Demir on Pexels | https://www.pexels.com/photo/29546550/
 - A Woman in White Shirt Coloring Her Hair | Photo by Nataliya Vaitkevich on Pexels | https://www.pexels.com/photo/8468036/
 - A Beautiful Woman with Dyed Hair | Photo by Arina Krasnikova on Pexels | https://www.pexels.com/photo/7752412/
-- Hairdresser Styling a Client's Hair | Photographer name pending on Pexels | https://www.pexels.com/photo/4783330/
+- Hairdresser Styling a Client's Hair | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/4783330/
 
 ### angelas-african-braiding-sanford
 - African Hair Braiding in Salon Setting | Photo by Nasiru othman on Pexels | https://www.pexels.com/photo/36441633/
-- A Young Woman Having Her Hair Braided | Photographer name pending on Pexels | https://www.pexels.com/photo/15576672/
-- A Woman Sitting Near the Sink | Photographer name pending on Pexels | https://www.pexels.com/photo/7755474/
-- Ceramic Sink in Hair Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/3736523/
+- A Young Woman Having Her Hair Braided | Photo by Vurzie Kim on Pexels | https://www.pexels.com/photo/15576672/
+- A Woman Sitting Near the Sink | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755474/
+- Ceramic Sink in Hair Salon | Photo by Polina Tankilevitch on Pexels | https://www.pexels.com/photo/3736523/
 
 ### harrisons-mobile-auto-repair-oviedo
 - Man Working on the Brakes of a Car | Photo by Gustavo Fring on Pexels | https://www.pexels.com/photo/6870328/
@@ -358,40 +358,40 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Mechanic Working on Car in Auto Workshop | Photo by Renee Razumov on Pexels | https://www.pexels.com/photo/33814735/
 
 ### cup-of-love-cafe-oviedo
-- Croissants and Latte on Top of a Marble Table | Photographer name pending on Pexels | https://www.pexels.com/photo/11764603/
-- Artistic Latte in Sunlit Cafe Setting | Photographer name pending on Pexels | https://www.pexels.com/photo/31875562/
-- Cappuccino with Heart Latte Art in Morning Light | Photographer name pending on Pexels | https://www.pexels.com/photo/28642833/
+- Croissants and Latte on Top of a Marble Table | Photo by Esra Nur Kalay on Pexels | https://www.pexels.com/photo/11764603/
+- Artistic Latte in Sunlit Cafe Setting | Photo by Dejana Radosevic on Pexels | https://www.pexels.com/photo/31875562/
+- Cappuccino with Heart Latte Art in Morning Light | Photo by Iulian Sandu on Pexels | https://www.pexels.com/photo/28642833/
 - Eggs Benedict with Hollandaise Sauce | Photo by Valeria Boltneva on Pexels | https://www.pexels.com/photo/30910429/
 
 ### pollo-al-fuego-sanford
-- Delicious Grilled Chicken Skewers Over Charcoal | Photographer name pending on Pexels | https://www.pexels.com/photo/36798124/
-- Grilled Chicken Skewers on Outdoor Barbecue | Photographer name pending on Pexels | https://www.pexels.com/photo/37667713/
-- Meat and Fries on White Plate | Photographer name pending on Pexels | https://www.pexels.com/photo/14716236/
-- Delicious Grilled Chicken Skewers on Barbecue | Photographer name pending on Pexels | https://www.pexels.com/photo/36869539/
+- Delicious Grilled Chicken Skewers Over Charcoal | Photo by Mohamed Olwy on Pexels | https://www.pexels.com/photo/36798124/
+- Grilled Chicken Skewers on Outdoor Barbecue | Photo by Sergej ***** on Pexels | https://www.pexels.com/photo/37667713/
+- Meat and Fries on White Plate | Photo by Atlantic Ambience on Pexels | https://www.pexels.com/photo/14716236/
+- Delicious Grilled Chicken Skewers on Barbecue | Photo by Mohamed Olwy on Pexels | https://www.pexels.com/photo/36869539/
 
 ### empanada-dealer-sanford
-- Crispy Empanadas with Dipping Sauces on Plate | Photographer name pending on Pexels | https://www.pexels.com/photo/28902899/
-- Empanadas on a Blue Plate | Photographer name pending on Pexels | https://www.pexels.com/photo/8279585/
-- Authentic Argentine Empanadas Close-Up | Photographer name pending on Pexels | https://www.pexels.com/photo/37135676/
-- Grilled Chicken Skewers on Barbecue Grill | Photographer name pending on Pexels | https://www.pexels.com/photo/36890245/
+- Crispy Empanadas with Dipping Sauces on Plate | Photo by pedro furtado on Pexels | https://www.pexels.com/photo/28902899/
+- Empanadas on a Blue Plate | Photo by Los Muertos Crew on Pexels | https://www.pexels.com/photo/8279585/
+- Authentic Argentine Empanadas Close-Up | Photo by Guillermo Berlin on Pexels | https://www.pexels.com/photo/37135676/
+- Grilled Chicken Skewers on Barbecue Grill | Photo by Mohamed Olwy on Pexels | https://www.pexels.com/photo/36890245/
 
 ### oh-my-gyro-longwood
-- Gyros with Fried Potatoes and Vegetables in Pita | Photographer name pending on Pexels | https://www.pexels.com/photo/6941006/
-- Pita Bread and Falafels on Tray with Vegetables | Photographer name pending on Pexels | https://www.pexels.com/photo/12814859/
-- Falafels and Pita Breads on Boards | Photographer name pending on Pexels | https://www.pexels.com/photo/7209386/
+- Gyros with Fried Potatoes and Vegetables in Pita | Photo by Alena Shekhovtcova on Pexels | https://www.pexels.com/photo/6941006/
+- Pita Bread and Falafels on Tray with Vegetables | Photo by Nadin Sh on Pexels | https://www.pexels.com/photo/12814859/
+- Falafels and Pita Breads on Boards | Photo by Ahmed Bhutta on Pexels | https://www.pexels.com/photo/7209386/
 - Greek Souvlaki with Tzatziki and Roasted Vegetables | Photo by Vincent Rivaud on Pexels | https://www.pexels.com/photo/38299607/
 
 ### arepas-cafe-and-more-altamonte
 - Traditional Arepa with Shredded Beef Filling | Photo by Nano Erdozain on Pexels | https://www.pexels.com/photo/29465175/
-- A Cup of Coffee on a Wooden Table | Photographer name pending on Pexels | https://www.pexels.com/photo/27496395/
-- Close-up of Fried Empanadas on a Tray | Photographer name pending on Pexels | https://www.pexels.com/photo/32912393/
-- Cafe Loft7 | Photographer name pending on Pexels | https://www.pexels.com/photo/28320963/
+- A Cup of Coffee on a Wooden Table | Photo by Esra Afşar on Pexels | https://www.pexels.com/photo/27496395/
+- Close-up of Fried Empanadas on a Tray | Photo by jose luis Umana on Pexels | https://www.pexels.com/photo/32912393/
+- Cafe Loft7 | Photo by Raymond Petrik on Pexels | https://www.pexels.com/photo/28320963/
 
 ### ben-thanh-kitchen-longwood
-- Delicious Bowl of Traditional Vietnamese Pho | Photographer name pending on Pexels | https://www.pexels.com/photo/34683316/
-- Vietnamese Banh Mi Sandwich on Wooden Table | Photographer name pending on Pexels | https://www.pexels.com/photo/35409563/
-- A Bowl of Pho on the Table | Photographer name pending on Pexels | https://www.pexels.com/photo/6646351/
-- Vietnamese Banh Mi and Sizzling Steak Breakfast | Photographer name pending on Pexels | https://www.pexels.com/photo/35306306/
+- Delicious Bowl of Traditional Vietnamese Pho | Photo by UNDO KIM on Pexels | https://www.pexels.com/photo/34683316/
+- Vietnamese Banh Mi Sandwich on Wooden Table | Photo by Jordan Coleman on Pexels | https://www.pexels.com/photo/35409563/
+- A Bowl of Pho on the Table | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/6646351/
+- Vietnamese Banh Mi and Sizzling Steak Breakfast | Photo by Lala Happy on Pexels | https://www.pexels.com/photo/35306306/
 
 ### seoul-garden-maitland
 - Korean Bibimbap in a Stone Bowl | Photo by Anil Sharma on Pexels | https://www.pexels.com/photo/39594967/
@@ -400,28 +400,28 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Bowl of Bibimbap Beside Plate of Lettuce on a Wooden Surface | Photo by Luis Becerra Fotógrafo on Pexels | https://www.pexels.com/photo/5773962/
 
 ### the-wildflower-sanford
-- Assorted Spanish Tapas with Sangria | Photographer name pending on Pexels | https://www.pexels.com/photo/21327986/
-- Entrees with Salsas and Cocktails on Table | Photographer name pending on Pexels | https://www.pexels.com/photo/4577740/
-- Top-View of Spanish Tapas with Beer | Photographer name pending on Pexels | https://www.pexels.com/photo/36799464/
-- Food on Table | Photographer name pending on Pexels | https://www.pexels.com/photo/14009280/
+- Assorted Spanish Tapas with Sangria | Photo by Ana Lourenco on Pexels | https://www.pexels.com/photo/21327986/
+- Entrees with Salsas and Cocktails on Table | Photo by Rachel Claire on Pexels | https://www.pexels.com/photo/4577740/
+- Top-View of Spanish Tapas with Beer | Photo by Jonas F on Pexels | https://www.pexels.com/photo/36799464/
+- Food on Table | Photo by Bas Linders on Pexels | https://www.pexels.com/photo/14009280/
 
 ### senor-tequila-winter-springs
-- Authentic Mexican Tacos on Colorful Table | Photographer name pending on Pexels | https://www.pexels.com/photo/37331926/
-- Mexican Cuisine Fajitas with Tortillas and Sauces | Photographer name pending on Pexels | https://www.pexels.com/photo/32375350/
-- Authentic Mexican Food | Photographer name pending on Pexels | https://www.pexels.com/photo/27603252/
-- Delicious Mexican Cuisine Spread on Table | Photographer name pending on Pexels | https://www.pexels.com/photo/36934934/
+- Authentic Mexican Tacos on Colorful Table | Photo by Susan Flores on Pexels | https://www.pexels.com/photo/37331926/
+- Mexican Cuisine Fajitas with Tortillas and Sauces | Photo by DΛVΞ GΛRCIΛ on Pexels | https://www.pexels.com/photo/32375350/
+- Authentic Mexican Food | Photo by Snappr on Pexels | https://www.pexels.com/photo/27603252/
+- Delicious Mexican Cuisine Spread on Table | Photo by Mohamed Olwy on Pexels | https://www.pexels.com/photo/36934934/
 
 ### lake-mary-fit-club
-- Personal Trainer Hosting a Class | Photographer name pending on Pexels | https://www.pexels.com/photo/6339323/
-- Strong Sportsman Training with Kettlebells in Gym | Photographer name pending on Pexels | https://www.pexels.com/photo/3888342/
-- Fitness Coaching Session in Gym Studio | Photographer name pending on Pexels | https://www.pexels.com/photo/33355990/
-- Supportive Personal Trainer Helping a Woman at the Gym | Photographer name pending on Pexels | https://www.pexels.com/photo/6551438/
+- Personal Trainer Hosting a Class | Photo by Pavel Danilyuk on Pexels | https://www.pexels.com/photo/6339323/
+- Strong Sportsman Training with Kettlebells in Gym | Photo by Andrea Piacquadio on Pexels | https://www.pexels.com/photo/3888342/
+- Fitness Coaching Session in Gym Studio | Photo by Katarzyna Kozak on Pexels | https://www.pexels.com/photo/33355990/
+- Supportive Personal Trainer Helping a Woman at the Gym | Photo by Andres Ayrton on Pexels | https://www.pexels.com/photo/6551438/
 
 ### anns-tailors-altamonte
-- A Tailor Measuring a Man's Sleeves | Photographer name pending on Pexels | https://www.pexels.com/photo/6765645/
-- Elderly Tailor Working in a Workshop | Photographer name pending on Pexels | https://www.pexels.com/photo/28885977/
-- A Tailor Measuring His Client Using a Tape Measure | Photographer name pending on Pexels | https://www.pexels.com/photo/6765514/
-- Tailor Focused on Sewing Project in Workshop | Photographer name pending on Pexels | https://www.pexels.com/photo/33078824/
+- A Tailor Measuring a Man's Sleeves | Photo by Tima Miroshnichenko on Pexels | https://www.pexels.com/photo/6765645/
+- Elderly Tailor Working in a Workshop | Photo by İsra Nilgün Özkan on Pexels | https://www.pexels.com/photo/28885977/
+- A Tailor Measuring His Client Using a Tape Measure | Photo by Tima Miroshnichenko on Pexels | https://www.pexels.com/photo/6765514/
+- Tailor Focused on Sewing Project in Workshop | Photo by Alireza Heidarpour on Pexels | https://www.pexels.com/photo/33078824/
 
 ### albas-lawn-services-oviedo
 - Charming Suburban Home with Green Lawn and Driveway | Photo by Alexander F Ungerer on Pexels | https://www.pexels.com/photo/31376756/
@@ -436,13 +436,13 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Gardener carrying trolley with green bush seedlings | Photo by Anna Shvets on Pexels | https://www.pexels.com/photo/5230955/
 
 ### downtown-barbers-apopka
-- Vintage Barbershop Facade with Iconic Pole | Photographer name pending on Pexels | https://www.pexels.com/photo/31162557/
-- Man Getting His Hair Cut at a Barber Shop | Photographer name pending on Pexels | https://www.pexels.com/photo/7447136/
+- Vintage Barbershop Facade with Iconic Pole | Photo by Luis Mario Montalvo Gallegos on Pexels | https://www.pexels.com/photo/31162557/
+- Man Getting His Hair Cut at a Barber Shop | Photo by Gustavo Fring on Pexels | https://www.pexels.com/photo/7447136/
 - Interior of a Barber Shop with Vintage Leather Chairs and Checkered Floor | Photo by Raphael Ragucci on Pexels | https://www.pexels.com/photo/17665771/
-- Man Wearing a Black Face Mask Trimming a Man's Beard | Photographer name pending on Pexels | https://www.pexels.com/photo/5853393/
+- Man Wearing a Black Face Mask Trimming a Man's Beard | Photo by alexandre saraiva carniato on Pexels | https://www.pexels.com/photo/5853393/
 
 ### mm-sparkle-and-shine-sanford
-- Bright Modern Living Room Interior with Natural Light | Photographer name pending on Pexels | https://www.pexels.com/photo/36777853/
-- A Woman Wiping a Kitchen Counter | Photographer name pending on Pexels | https://www.pexels.com/photo/5591852/
-- A Clean and Tidy House Interior | Photographer name pending on Pexels | https://www.pexels.com/photo/10450050/
-- A Clean and Organized Home Interior | Photographer name pending on Pexels | https://www.pexels.com/photo/8031915/
+- Bright Modern Living Room Interior with Natural Light | Photo by Curtis Adams on Pexels | https://www.pexels.com/photo/36777853/
+- A Woman Wiping a Kitchen Counter | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/5591852/
+- Women Cleaning the House | Photo by Tima Miroshnichenko on Pexels | https://www.pexels.com/photo/6197121/
+- A Clean and Organized Home Interior | Photo by Curtis Adams on Pexels | https://www.pexels.com/photo/8031915/
