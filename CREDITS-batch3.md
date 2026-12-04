@@ -1,11 +1,11 @@
 # Photo credits: Batch 3 previews
 
-All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels License. They stand in for each business's own photos and do not show that business or its work. Images were resized and recompressed; one (12919779) was cropped to remove another business's sign.
+All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels License. They stand in for each business's own photos and do not show that business or its work. Images were resized and recompressed.
 
 ## Seminole Appliance Repair  (`seminole-appliance-repair-winter-springs`)
-- Photo by Bulat843 🌙 on Pexels | https://www.pexels.com/photo/34734504/
-- Photo by Bulat843 🌙 on Pexels | https://www.pexels.com/photo/32588545/
-- Photo by Bulat843 🌙 on Pexels | https://www.pexels.com/photo/38709543/
+- Photo by AR Abnoy on Pexels | https://www.pexels.com/photo/16509869/
+- Photo by Frank Schrader on Pexels | https://www.pexels.com/photo/40453009/
+- Photo by AS Photography on Pexels | https://www.pexels.com/photo/213162/
 
 ## Your Favorite Painter  (`your-favorite-painter-sanford`)
 - Photo by Antoni Shkraba on Pexels | https://www.pexels.com/photo/5493655/
@@ -13,12 +13,12 @@ All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels
 - Photo by Antoni Shkraba on Pexels | https://www.pexels.com/photo/5493653/
 
 ## Tito's Pipe & Drain  (`titos-pipe-and-drain-altamonte`)
-- Photo by Bulat843 🌙 on Pexels | https://www.pexels.com/photo/32588548/
 - Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/7220892/
+- Photo by Konstantin Mishchenko on Pexels | https://www.pexels.com/photo/10961064/
 - Photo by Sergei Starostin on Pexels | https://www.pexels.com/photo/29181494/
 
 ## Didier's Handyman Service  (`didiers-handyman-sanford`)
-- Photo by Jimmy Liao on Pexels | https://www.pexels.com/photo/17063686/
+- Photo by Matt Adams on Pexels | https://www.pexels.com/photo/38934134/
 - Photo by Lisa Fotios on Pexels | https://www.pexels.com/photo/15406523/
 - Photo by kaboompics on Pexels | https://www.pexels.com/photo/7285924/
 
@@ -37,7 +37,7 @@ All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels
 - Photo by Samet Kaplan 🇹🇷 on Pexels | https://www.pexels.com/photo/32160044/
 
 ## Elite Pressure Washing & Paver Sealing  (`elite-pressure-washing-oviedo`)
-- Photo by David McElwee on Pexels | https://www.pexels.com/photo/12919779/
+- Photo by Shivansh Sharma on Pexels | https://www.pexels.com/photo/20296972/
 - Photo by Erik Mclean on Pexels | https://www.pexels.com/photo/4876669/
 - Photo by Curtis Adams on Pexels | https://www.pexels.com/photo/16501258/
 
@@ -52,14 +52,14 @@ All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels
 - Photo by Vladimir Srajber on Pexels | https://www.pexels.com/photo/11806490/
 
 ## Griff's Mobile Detailing  (`griffs-mobile-detailing-longwood`)
-- Photo by WAVYVISUALS on Pexels | https://www.pexels.com/photo/20042055/
-- Photo by Torque Detail on Pexels | https://www.pexels.com/photo/7154633/
+- Photo by Khunkorn Laowisit on Pexels | https://www.pexels.com/photo/5233261/
+- Photo by Tima Miroshnichenko on Pexels | https://www.pexels.com/photo/6872572/
 - Photo by Khunkorn Laowisit on Pexels | https://www.pexels.com/photo/5233268/
-- Photo by Bojan Milic on Pexels | https://www.pexels.com/photo/11349965/
+- Photo by Khunkorn Laowisit on Pexels | https://www.pexels.com/photo/5233258/
 
 ## SCB Services  (`scb-services-longwood`)
 - Photo by Erik Mclean on Pexels | https://www.pexels.com/photo/4876669/
-- Photo by David McElwee on Pexels | https://www.pexels.com/photo/12919779/
+- Photo by Shivansh Sharma on Pexels | https://www.pexels.com/photo/20296972/
 - Photo by Mehmet Turgut  Kirkgoz  on Pexels | https://www.pexels.com/photo/14076978/
 
 ## Atlas Dumpster Rental  (`atlas-dumpster-rental-casselberry`)
@@ -70,7 +70,7 @@ All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels
 ## Alebrije Mexican Grill & Tequila Bar  (`alebrije-mexican-grill-sanford`)
 - Photo by DΛVΞ GΛRCIΛ on Pexels | https://www.pexels.com/photo/33614225/
 - Photo by Snappr   on Pexels | https://www.pexels.com/photo/27588770/
-- Photo by Jonathan  Reynaga on Pexels | https://www.pexels.com/photo/17429158/
+- Photo by Los Muertos Crew on Pexels | https://www.pexels.com/photo/8448333/
 - Photo by ROMAN ODINTSOV on Pexels | https://www.pexels.com/photo/4958726/
 
 ## Rita's Café: Books, Wine & Language Exchange  (`ritas-cafe-lake-mary`)
@@ -87,7 +87,7 @@ All photos are free stock from [Pexels](https://www.pexels.com) under the Pexels
 ## Chamoyada Mangonada  (`chamoyada-mangonada-apopka`)
 - Photo by MikeGz on Pexels | https://www.pexels.com/photo/18237485/
 - Photo by ROMAN ODINTSOV on Pexels | https://www.pexels.com/photo/5060377/
-- Photo by César O'neill on Pexels | https://www.pexels.com/photo/33149220/
+- Photo by Alejandro Aznar on Pexels | https://www.pexels.com/photo/28525188/
 
 ## Diversion  (`diversion-vintage-sanford`)
 - Photo by Marina Gr on Pexels | https://www.pexels.com/photo/9781394/
