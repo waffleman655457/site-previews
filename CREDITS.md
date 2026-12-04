@@ -232,9 +232,9 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Pink Nail Polishes on the Table | Photo by cottonbro studio on Pexels | https://www.pexels.com/photo/10605240/
 
 ### nailed-it-salon-winter-park
-- Woman in a Lace Top Wearing Gloves Holding a Person's Finger | Photographer name pending on Pexels | https://www.pexels.com/photo/4677859/
-- A Person Doing a Manicure | Photo by Viktorya Sergeeva on Pexels | https://www.pexels.com/photo/14267564/
 - Pink Flower and Woman Manicure | Photographer name pending on Pexels | https://www.pexels.com/photo/20715643/
+- A Person Doing a Manicure | Photo by Viktorya Sergeeva on Pexels | https://www.pexels.com/photo/14267564/
+- Woman in a Lace Top Wearing Gloves Holding a Person's Finger | Photographer name pending on Pexels | https://www.pexels.com/photo/4677859/
 - Interior of a Beauty Salon | Photo by RDNE Stock project on Pexels | https://www.pexels.com/photo/7755155/
 
 ### sophisticated-tips-sanford
@@ -250,8 +250,8 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Woman With Red Nail Polish on Toes Receiving Foot Massage | Photographer name pending on Pexels | https://www.pexels.com/photo/6663599/
 
 ### lash-me-lounge-lake-mary
-- Professional Eyelash Extension Application Close-Up | Photographer name pending on Pexels | https://www.pexels.com/photo/33723106/
 - Woman Doing Lashes at Beautician | Photographer name pending on Pexels | https://www.pexels.com/photo/16554435/
+- Professional Eyelash Extension Application Close-Up | Photographer name pending on Pexels | https://www.pexels.com/photo/33723106/
 - Person Working on Eyelash of a Woman | Photographer name pending on Pexels | https://www.pexels.com/photo/5128220/
 - Close-Up of Eyelash Extension Procedure | Photographer name pending on Pexels | https://www.pexels.com/photo/36930354/
 
@@ -328,8 +328,8 @@ Images were resized and recompressed; CSS adds a color tint and grain.
 - Ceramic Sink in Hair Salon | Photographer name pending on Pexels | https://www.pexels.com/photo/3736523/
 
 ### harrisons-mobile-auto-repair-oviedo
-- Open Hood of a Car | Photo by Sergey Meshkov on Pexels | https://www.pexels.com/photo/8478228/
 - Man Working on the Brakes of a Car | Photo by Gustavo Fring on Pexels | https://www.pexels.com/photo/6870328/
+- Open Hood of a Car | Photo by Sergey Meshkov on Pexels | https://www.pexels.com/photo/8478228/
 - Mechanic Repairing Engine | Photo by Artem Podrez on Pexels | https://www.pexels.com/photo/8985461/
 - Automotive Brake Maintenance in Workshop | Photo by agustin olmedo on Pexels | https://www.pexels.com/photo/30470930/
 
